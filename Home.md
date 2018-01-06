@@ -12,6 +12,10 @@ Get a listing:
 ```
 Listing.at(CONTRACT_ADDR_HERE).getListing.call(LISTING_INDEX_HERE)
 ```
+Get number of listings:
+```
+Listing.at(CONTRACT_ADDR_HERE).listingsLength.call()
+```
 
 Note that you are going to have to change the contract address to match your local contract. When you migrate contracts, the contract address will be shown and look similar to this:
 ```

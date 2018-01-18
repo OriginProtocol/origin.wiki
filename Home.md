@@ -5,7 +5,8 @@ Troubleshooting
 Usual steps to clear up common problems:
 1. Change Metamask network to different network, and then back to the one you're working on. (This forces it to re-load account information.)
 2. Disable Metamask in Chrome, and then re-enable this. (This forces it to discard anything it's cached, which causes `Error: the tx doesn't have the correct nonce.`) 
-3. Delete Truffle compiled contracts and re-compile: `rm -rf build/contracts && truffle compile --all`
+3. Clean blockchain state with `truffle networks --clean`
+4. Delete Truffle compiled contracts and re-compile: `rm -rf build/contracts && truffle compile --all`
 
 Inspecting and debugging local blockchain
 ===

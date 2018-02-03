@@ -1,5 +1,17 @@
 Welcome to the Origin Demo-Dapp wiki!
 
+Contract Addresses
+===
+This is the address of our `Listing` contract on the test networks. 
+
+On Ropsten (3)
+
+      "address": "0x846583c59c809c3b16f6669c18b594fc7cc10c19"
+
+On Rinkeby (4)
+
+      "address": "0x8866743c7cc7073876b9b5018490a83383804f92"
+
 Troubleshooting 
 ===
 Usual steps to clear up common problems:
